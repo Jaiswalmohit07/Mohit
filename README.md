@@ -17,3 +17,10 @@ A respectful, non-graphic 60-second AI-generated illustrative 3D breaking-news d
 
 - **[human_kaise_bane_part1.mp4](https://github.com/Jaiswalmohit07/Mohit/raw/main/human_kaise_bane_part1.mp4)** — Master Copy (`1080×1920`, `30 fps`, `96.45s`, `10.5 MB`, H.264 / `48 kHz` stereo AAC, faststart)
 - **[human_kaise_bane_part1_share.mp4](https://github.com/Jaiswalmohit07/Mohit/raw/main/human_kaise_bane_part1_share.mp4)** — Compact Share Copy (`1080×1920`, `30 fps`, `96.45s`, `7.4 MB`, H.264 / `48 kHz` stereo AAC, faststart)
+
+## Hum Paida Nahi Huye… Ek Galti Se Bache Hain! — Part 2 (2D Paper-Cutout Reel)
+87-second vertical (`1080×1920`, `30 fps`) 2D watercolor paper-cutout animated reel (*"Paani Se Zameen Ka Safar"*) with Tiktaalik hero evolution, sea monster ocean chase, drought crisis, first breath of air, wet-sand footsteps, Aarav emotional twist, and Part 3 asteroid cliffhanger.
+
+- **[human_kaise_bane_part2.mp4](https://github.com/Jaiswalmohit07/Mohit/raw/main/human_kaise_bane_part2.mp4)** — Master Copy (`1080×1920`, `30 fps`, `87.13s`, `10.4 MB`, H.264 / `48 kHz` stereo AAC, faststart)
+- **[human_kaise_bane_part2_share.mp4](https://github.com/Jaiswalmohit07/Mohit/raw/main/human_kaise_bane_part2_share.mp4)** — Compact Share Copy (`1080×1920`, `30 fps`, `87.13s`, `6.8 MB`, H.264 / `48 kHz` stereo AAC, faststart)
+
