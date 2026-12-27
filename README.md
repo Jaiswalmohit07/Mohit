@@ -12,3 +12,8 @@ A respectful, non-graphic 60-second AI-generated illustrative 3D breaking-news d
 
 > **Disclaimer:** Illustrative **AI-Generated 3D Reconstruction** — *not* actual CCTV footage. Exact cause of the collision remains under investigation.
 
+## Hum Paida Nahi Huye… Ek Galti Se Bache Hain! — Part 1 (2D Paper-Cutout Reel)
+96-second vertical (`1080×1920`, `30 fps`) 2D hand-painted watercolor paper-cutout animated reel (*"Samundar Ki Pehli Chingaari"*) with 50 dynamic shots, embossed cold-press paper relief, torn-paper transitions, `hi-IN` storytelling voiceover, synced Hinglish captions, cinematic emotional BGM, and SFX.
+
+- **[human_kaise_bane_part1.mp4](https://github.com/Jaiswalmohit07/Mohit/raw/main/human_kaise_bane_part1.mp4)** — Master Copy (`1080×1920`, `30 fps`, `96.45s`, `10.5 MB`, H.264 / `48 kHz` stereo AAC, faststart)
+- **[human_kaise_bane_part1_share.mp4](https://github.com/Jaiswalmohit07/Mohit/raw/main/human_kaise_bane_part1_share.mp4)** — Compact Share Copy (`1080×1920`, `30 fps`, `96.45s`, `7.4 MB`, H.264 / `48 kHz` stereo AAC, faststart)
