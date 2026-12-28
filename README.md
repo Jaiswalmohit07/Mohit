@@ -24,3 +24,8 @@ A respectful, non-graphic 60-second AI-generated illustrative 3D breaking-news d
 - **[human_kaise_bane_part2.mp4](https://github.com/Jaiswalmohit07/Mohit/raw/main/human_kaise_bane_part2.mp4)** — Master Copy (`1080×1920`, `30 fps`, `87.13s`, `10.4 MB`, H.264 / `48 kHz` stereo AAC, faststart)
 - **[human_kaise_bane_part2_share.mp4](https://github.com/Jaiswalmohit07/Mohit/raw/main/human_kaise_bane_part2_share.mp4)** — Compact Share Copy (`1080×1920`, `30 fps`, `87.13s`, `6.8 MB`, H.264 / `48 kHz` stereo AAC, faststart)
 
+## Vikram Aur Betal — 3D Animated Short (30 Sec)
+30-second stylized Pixar/DreamWorks-style 3D CGI animated short (*"विक्रम और बेताल — एक अनोखी पहेली"*) featuring 7 character-consistent moonlit jungle scenes, smooth camera motion, drifting mist, floating fireflies, flickering torchlight bloom, mystical Indian background score, synced SFX, Devanagari + Hinglish subtitles, and distinct Hindi character voiceovers (`hi-IN-MadhurNeural` tuned for Narrator, Raja Vikramaditya, and Betal).
+
+- **[vikram_betal_3d_30sec.mp4](https://github.com/Jaiswalmohit07/Mohit/raw/main/vikram_betal_3d_30sec.mp4)** — Full HD Master (`1920×1080`, `24 fps`, `30.0s`, `16.1 MB`, H.264 / `48 kHz` stereo AAC, faststart)
+- **[vikram_betal_3d_30sec_share.mp4](https://github.com/Jaiswalmohit07/Mohit/raw/main/vikram_betal_3d_30sec_share.mp4)** — Compact Share Copy (`1280×720`, `24 fps`, `30.0s`, `5.1 MB`, H.264 / `48 kHz` stereo AAC, faststart)
